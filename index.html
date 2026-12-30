@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Голоса CybernetAI: послушайте на русском и казахском</title>
+<meta name="description" content="11 голосов CybernetAI для звонков клиентам на русском и казахском. Послушайте, сравните и соберите подборку.">
+<meta name="theme-color" content="#0E63E6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&display=swap">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-ton="tyomno">
+<a class="k-glavnomu" href="#katalog">Сразу к голосам</a>
+<canvas id="scena" aria-hidden="true"></canvas>
+<div id="belo" aria-hidden="true"></div>
+
+<header class="shapka">
+  <a href="#nachalo" class="shapka__logo"><svg class="logo" viewBox="0 0 3445 830" role="img" aria-label="Cybernet"><rect class="logo__p" x="0.5" y="348" width="53" height="132.5" rx="26.5"/><rect class="logo__p" x="103.0" y="288" width="53" height="252.5" rx="26.5"/><rect class="logo__p" x="205.5" y="47" width="53" height="735" rx="26.5"/><rect class="logo__p" x="308.5" y="144" width="53" height="540.5" rx="26.5"/><rect class="logo__p" x="411.0" y="213" width="53" height="402.5" rx="26.5"/><rect class="logo__p" x="513.5" y="0" width="53" height="829.5" rx="26.5"/><rect class="logo__p" x="616.5" y="162" width="53" height="505" rx="26.5"/><rect class="logo__p" x="719.0" y="271" width="53" height="286.5" rx="26.5"/><path class="logo__b" fill-rule="evenodd" d="M1615.5 5.5C1640.5 5.5 1665.5 5.5 1690.5 5.5C1690.3 94.8 1690.5 184.2 1691 273.5C1715.4 243.9 1746.9 229.2 1785.5 229.5C1843.4 230.9 1887.6 255.8 1918 304.5C1936.7 339.5 1944.1 376.8 1940 416.5C1935.4 469.5 1912.3 512 1870.5 544C1832.6 567.2 1791.9 573.5 1748.5 563C1725.4 556.4 1706.2 543.9 1691 525.5C1690.5 536.2 1690.3 546.8 1690.5 557.5C1665.5 557.5 1640.5 557.5 1615.5 557.5C1615.5 373.5 1615.5 189.5 1615.5 5.5ZM1766.5 297.5C1813.6 296.5 1844.5 318.5 1859 363.5C1870.1 402.9 1863.5 438.9 1839 471.5C1811.8 499.6 1779.6 507.1 1742.5 494C1708.5 478.6 1690 452.1 1687 414.5C1684.8 391.7 1687.8 369.7 1696 348.5C1710.7 319.3 1734.2 302.3 1766.5 297.5Z"/><path class="logo__a" fill-rule="evenodd" d="M3367.5 121.5C3392.5 121.5 3417.5 121.5 3442.5 121.5C3442.5 160.5 3442.5 199.5 3442.5 238.5C3461.5 238.5 3480.5 238.5 3499.5 238.5C3499.5 261.5 3499.5 284.5 3499.5 307.5C3480.5 307.5 3461.5 307.5 3442.5 307.5C3442.5 390.8 3442.5 474.2 3442.5 557.5C3417.5 557.5 3392.5 557.5 3367.5 557.5C3367.5 474.2 3367.5 390.8 3367.5 307.5C3357.2 307.5 3346.8 307.5 3336.5 307.5C3336.5 284.5 3336.5 261.5 3336.5 238.5C3346.8 238.5 3357.2 238.5 3367.5 238.5C3367.5 199.5 3367.5 160.5 3367.5 121.5Z"/><path class="logo__b" fill-rule="evenodd" d="M1084.5 229.5C1118.5 228.5 1150.3 236.1 1180 252.5C1180.8 280.5 1180.7 308.5 1179.5 336.5C1152 308.8 1118.6 296 1079.5 298C1022.9 307.4 993.9 340.9 992.5 398.5C992 431.1 1003.7 458.2 1027.5 480C1053.1 498.3 1081.4 504.3 1112.5 498C1139.4 492.9 1161.7 480.1 1179.5 459.5C1180.8 487.5 1180.8 515.5 1179.5 543.5C1156 557.2 1130.7 565 1103.5 567C1065.1 571.2 1028.8 564.5 994.5 547C948.3 518 922.4 476.2 917 421.5C910.2 361.2 928.7 310.3 972.5 269C1005.3 243.2 1042.7 230.1 1084.5 229.5Z"/><path class="logo__b" fill-rule="evenodd" d="M2151.5 229.5C2227.6 230 2276.4 266.6 2298 339.5C2304 364.8 2306.5 390.5 2305.5 416.5C2229.5 416.5 2153.5 416.5 2077.5 416.5C2078.7 445.4 2090.4 468.9 2112.5 487C2139.5 502.2 2167.5 504.2 2196.5 493C2209.1 486.4 2220 477.5 2229 466.5C2233.2 460.8 2237.4 455.1 2241.5 449.5C2262.5 461 2283.2 473 2303.5 485.5C2271 541.6 2222 568.9 2156.5 567.5C2081.8 567.3 2032.3 532 2008 461.5C1993.7 408.4 1999.1 357.4 2024 308.5C2052.6 259.6 2095.1 233.3 2151.5 229.5ZM2147.5 294.5C2184.3 291.8 2210.1 307.1 2225 340.5C2226.8 345 2228 349.7 2228.5 354.5C2179.8 354.7 2131.2 354.5 2082.5 354C2088.4 330.9 2101.7 313.5 2122.5 302C2130.6 298.4 2139 295.9 2147.5 294.5Z"/><path class="logo__b" fill-rule="evenodd" d="M2527.5 229.5C2549.8 228.8 2570.8 233.7 2590.5 244C2591.1 244.7 2591.4 245.6 2591.5 246.5C2581.9 268.8 2571.9 291 2561.5 313C2557.2 311.3 2552.9 309.3 2548.5 307C2492.7 293.8 2462.6 316 2458 373.5C2457.5 434.8 2457.3 496.2 2457.5 557.5C2432.2 557.5 2406.8 557.5 2381.5 557.5C2381.5 451.2 2381.5 344.8 2381.5 238.5C2406.8 238.5 2432.2 238.5 2457.5 238.5C2457.3 247.2 2457.5 255.8 2458 264.5C2471 249.6 2486.8 239.1 2505.5 233C2512.9 231.4 2520.2 230.2 2527.5 229.5Z"/><path class="logo__a" fill-rule="evenodd" d="M2787.5 229.5C2817.6 228 2845 235.9 2869.5 253C2888.9 269.4 2900.4 290.2 2904 315.5C2905.4 323.8 2906.4 332.1 2907 340.5C2907.5 412.8 2907.7 485.2 2907.5 557.5C2882.5 557.5 2857.5 557.5 2832.5 557.5C2832.7 492.8 2832.5 428.2 2832 363.5C2832 345.6 2827.7 329 2819 313.5C2806.7 301.3 2791.9 296 2774.5 297.5C2751.6 295.5 2733.8 303.8 2721 322.5C2715.1 335.2 2711.5 348.6 2710 362.5C2709 371.8 2708.4 381.1 2708 390.5C2707.5 446.2 2707.3 501.8 2707.5 557.5C2682.5 557.5 2657.5 557.5 2632.5 557.5C2632.5 451.2 2632.5 344.8 2632.5 238.5C2657.5 238.5 2682.5 238.5 2707.5 238.5C2707.3 247.8 2707.5 257.2 2708 266.5C2729.5 243.3 2756 231 2787.5 229.5Z"/><path class="logo__a" fill-rule="evenodd" d="M3134.5 229.5C3209.9 229.6 3258.8 265.6 3281 337.5C3287.4 363.4 3290.2 389.8 3289.5 416.5C3213.2 416.5 3136.8 416.5 3060.5 416.5C3062.4 443.8 3073.4 466.7 3093.5 485C3113.6 498.3 3135.6 503 3159.5 499C3180.4 495.1 3197.6 484.9 3211 468.5C3215.5 462.2 3220 455.8 3224.5 449.5C3245.8 460.8 3266.8 472.7 3287.5 485C3259.5 534.9 3216.8 562.3 3159.5 567C3129.1 570.2 3099.8 566.2 3071.5 555C3022.6 530.1 2994.1 490.2 2986 435.5C2977.6 379.6 2990.2 329.3 3024 284.5C3052.9 250.3 3089.7 232 3134.5 229.5ZM3131.5 294.5C3174.5 292.5 3201.5 312.1 3212.5 353.5C3163.8 354.5 3115.2 354.8 3066.5 354.5C3075.4 320.5 3097.1 300.5 3131.5 294.5Z"/><path class="logo__b" fill-rule="evenodd" d="M1208.5 238.5C1238.8 238.2 1269.2 238.5 1299.5 239.5C1329.1 301 1358.9 362.3 1389 423.5C1419.2 362 1449.7 300.7 1480.5 239.5C1508.8 238.3 1537.2 238.2 1565.5 239C1481.1 402.9 1396.6 566.8 1312 730.5C1283.9 731.5 1255.7 731.8 1227.5 731.5C1265.9 656.6 1304.9 581.9 1344.5 507.5C1298.9 417.9 1253.6 328.3 1208.5 238.5Z"/></svg></a>
+  <nav aria-label="Разделы">
+    <a href="#katalog">Голоса</a>
+    <a href="#zvonok">Как звучит звонок</a>
+    <a href="#svyaz" class="knopka knopka--shapka">Связаться</a>
+  </nav>
+</header>
+
+<main>
+<section id="nachalo" class="nachalo">
+  <div class="nachalo__ekran">
+    <div class="nachalo__tekst">
+      <h1>Выберите голос, который позвонит вашим клиентам</h1>
+      <p class="lid"><span id="skolko"></span> CybernetAI говорят на русском и казахском. Послушайте, как они знакомятся, продают и напоминают о платеже.</p>
+      <div class="ryad">
+        <button class="knopka knopka--belaya" id="geroy-play"><span class="ikonka" aria-hidden="true"></span><span class="podpis"></span></button>
+        <button class="knopka knopka--kontur" id="mikrofon" aria-pressed="false">Сказать самому</button>
+      </div>
+      <p class="nachalo__status" id="geroy-status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section id="katalog" class="katalog" aria-labelledby="kat-z">
+  <div class="shirina">
+    <div class="katalog__verh">
+      <h2 id="kat-z">Одна фраза, разные голоса</h2>
+      <div class="pereklyuchateli">
+        <div class="yazyk" role="group" aria-label="Язык записи">
+          <button data-yazyk="ru">Русский</button><button data-yazyk="kk">Қазақша</button>
+        </div>
+        <div class="yazyk" role="group" aria-label="Качество звука">
+          <button data-tel="">Чистый звук</button><button data-tel="1">Как в телефоне</button>
+        </div>
+      </div>
+    </div>
+    <div class="filtry">
+      <div class="frazy" role="group" aria-label="Фраза" id="frazy"></div>
+      <div class="pol" role="group" aria-label="Чей голос">
+        <button data-pol="">Все</button><button data-pol="zh"><i class="tochka tochka--zh"></i>Женские</button><button data-pol="m"><i class="tochka tochka--m"></i>Мужские</button>
+      </div>
+    </div>
+    <p class="podborka-verh" id="podborka-verh" hidden>Для вас отобрали эти голоса. <button id="pokazat-vse" class="ssylka">Показать все</button></p>
+    <div class="golosa" id="golosa"></div>
+    <div class="katalog__niz">
+      <button class="knopka knopka--sinyaya" id="podryad"></button>
+      <p id="kat-status" aria-live="polite"></p>
+    </div>
+  </div>
+  <div class="partnyory" id="partnyory">
+    <h2 class="shirina">Нам доверяют</h2>
+    <ul class="lenta"><li><img src="partnyory/halykbank.webp" alt="Halyk Bank" loading="lazy"></li><li><img src="partnyory/freedom.webp" alt="Freedom Finance Bank" loading="lazy"></li><li><img src="partnyory/kcell.webp" class="uzhe" alt="Kcell" loading="lazy"></li><li><img src="partnyory/homecreditbank.webp" class="shire" alt="Home Credit Bank" loading="lazy"></li><li><img src="partnyory/toyota.webp" alt="Toyota Financial Services" loading="lazy"></li><li><img src="partnyory/fortebank.webp" alt="ForteBank" loading="lazy"></li><li><img src="partnyory/bigroup.webp" alt="BI Group" loading="lazy"></li><li><img src="partnyory/moneyman.webp" alt="Moneyman" loading="lazy"></li><li><img src="partnyory/cvet/alataucitybank.webp" alt="Alatau City Bank" loading="lazy"></li></ul>
+    <ul class="lenta"><li><img src="partnyory/halykmarket.webp" alt="Halyk Market" loading="lazy"></li><li><img src="partnyory/kapitalbank.webp" alt="Kapitalbank" loading="lazy"></li><li><img src="partnyory/mycar.webp" alt="Mycar Finance" loading="lazy"></li><li><img src="partnyory/sunfinance.webp" alt="Sun Finance" loading="lazy"></li><li><img src="partnyory/swisscapital.webp" alt="Swiss Capital" loading="lazy"></li><li><img src="partnyory/cvet/unafinancial.svg" alt="UnaFinancial" loading="lazy"></li><li><img src="partnyory/tascredit.webp" alt="TAScredit" loading="lazy"></li><li><img src="partnyory/yangi.webp" alt="Yangi Bank" loading="lazy"></li></ul>
+  </div>
+</section>
+
+<section id="zvonok" class="zvonok" aria-labelledby="zv-z">
+  <div class="zvonok__ekran">
+    <h2 id="zv-z">Как звучит звонок</h2>
+    <ol class="repliki" id="repliki"></ol>
+    <p class="zvonok__podpis"><i class="tochka tochka--bot"></i>Голос CybernetAI <i class="tochka tochka--klient"></i>Клиент. Пример разговора</p>
+  </div>
+</section>
+
+<section id="svyaz" class="svyaz" aria-labelledby="sv-z">
+  <div class="shirina">
+    <h2 id="sv-z">Запустим выбранный голос на ваших звонках</h2>
+    <p class="lid">Первые 1 000 разговоров бесплатно. Настроить и запустить можно за день.</p>
+    <div class="ryad">
+      <a class="knopka knopka--belaya" id="pismo" href="mailto:info@cyber-net.ai">Написать на почту</a>
+      <!-- номер уточняется; вернуть ссылкой: <a class="knopka knopka--kontur" href="tel:+7...">+7 ...</a> -->
+      <span class="knopka knopka--kontur">Номер телефона</span>
+    </div>
+  </div>
+  <footer class="podval">
+    <p>ТОО «Cybernet (Кибернет)», БИН 200340022598<br>Алматы, ул. Маркова, 22/37, 5 этаж<br><a href="mailto:info@cyber-net.ai">info@cyber-net.ai</a></p>
+    <p>Все голоса на сайте синтезированы искусственным интеллектом.</p>
+    <p><a href="politika.html">Политика конфиденциальности</a><br><a href="https://cyber-net.ai/kk-ru/terms">Пользовательское соглашение</a><br><a href="https://cyber-net.ai/kk-ru">Сайт компании</a></p>
+  </footer>
+</section>
+</main>
+
+<div class="podborka" id="podborka" hidden>
+  <span id="podborka-tekst"></span>
+  <button class="knopka knopka--belaya" id="kopirovat">Скопировать ссылку</button>
+  <button class="ssylka" id="ochistit">Очистить</button>
+</div>
+
+<script src="js/dannye.js?v=9"></script>
+<script src="js/app.js?v=9"></script>
+<script src="js/scena.js?v=9"></script>
+</body>
+</html>
